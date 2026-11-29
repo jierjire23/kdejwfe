@@ -1,7 +1,12 @@
 {
-    "last_offer_title": "Looting Mk. 3 (Survivor)",
-    "last_changed_at": "2026-11-29 08:10 UTC",
+    "last_offer_title": "Il Toro Blueprint",
+    "last_changed_at": "2026-11-29 23:14 UTC",
     "history": [
+        {
+            "at": "2026-11-29 23:14 UTC",
+            "old": "Looting Mk. 3 (Survivor)",
+            "new": "Il Toro Blueprint"
+        },
         {
             "at": "2026-11-29 08:10 UTC",
             "old": "Planks",
