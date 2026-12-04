@@ -1,7 +1,12 @@
 {
-    "last_offer_title": "Stiletto IV",
-    "last_changed_at": "2026-12-03 02:50 UTC",
+    "last_offer_title": "Herbal Bandage",
+    "last_changed_at": "2026-12-04 03:46 UTC",
     "history": [
+        {
+            "at": "2026-12-04 03:46 UTC",
+            "old": "Stiletto IV",
+            "new": "Herbal Bandage"
+        },
         {
             "at": "2026-12-03 02:50 UTC",
             "old": "Bastion Cell",
