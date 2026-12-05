@@ -1,7 +1,12 @@
 {
-    "last_offer_title": "Heavy Ammo",
-    "last_changed_at": "2026-12-04 13:50 UTC",
+    "last_offer_title": "Sensors",
+    "last_changed_at": "2026-12-05 12:21 UTC",
     "history": [
+        {
+            "at": "2026-12-05 12:21 UTC",
+            "old": "Heavy Ammo",
+            "new": "Sensors"
+        },
         {
             "at": "2026-12-04 13:50 UTC",
             "old": "Herbal Bandage",
