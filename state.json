@@ -1,7 +1,12 @@
 {
-    "last_offer_title": "ARC Alloy",
-    "last_changed_at": "2026-12-06 01:59 UTC",
+    "last_offer_title": "Stencil Parts",
+    "last_changed_at": "2026-12-06 18:47 UTC",
     "history": [
+        {
+            "at": "2026-12-06 18:47 UTC",
+            "old": "ARC Alloy",
+            "new": "Stencil Parts"
+        },
         {
             "at": "2026-12-06 01:59 UTC",
             "old": "Sensors",
@@ -246,11 +251,6 @@
             "at": "2026-11-11 06:54 UTC",
             "old": "Herbal Bandage",
             "new": "Showstopper"
-        },
-        {
-            "at": "2026-11-11 00:36 UTC",
-            "old": "Vulcano",
-            "new": "Herbal Bandage"
         }
     ]
 }
