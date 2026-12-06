@@ -1,7 +1,12 @@
 {
-    "last_offer_title": "Sensors",
-    "last_changed_at": "2026-12-05 12:21 UTC",
+    "last_offer_title": "ARC Alloy",
+    "last_changed_at": "2026-12-06 01:59 UTC",
     "history": [
+        {
+            "at": "2026-12-06 01:59 UTC",
+            "old": "Sensors",
+            "new": "ARC Alloy"
+        },
         {
             "at": "2026-12-05 12:21 UTC",
             "old": "Heavy Ammo",
