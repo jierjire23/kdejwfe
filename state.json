@@ -1,7 +1,12 @@
 {
-    "last_offer_title": "Tempest IV",
-    "last_changed_at": "2026-12-07 09:16 UTC",
+    "last_offer_title": "Fabric",
+    "last_changed_at": "2026-12-07 23:07 UTC",
     "history": [
+        {
+            "at": "2026-12-07 23:07 UTC",
+            "old": "Tempest IV",
+            "new": "Fabric"
+        },
         {
             "at": "2026-12-07 09:16 UTC",
             "old": "Kettle IV",
@@ -246,11 +251,6 @@
             "at": "2026-11-12 10:30 UTC",
             "old": "Hand Drill",
             "new": "Bastion Cell"
-        },
-        {
-            "at": "2026-11-12 02:37 UTC",
-            "old": "Deadline",
-            "new": "Hand Drill"
         }
     ]
 }
