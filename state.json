@@ -1,7 +1,12 @@
 {
-    "last_offer_title": "Stencil Parts",
-    "last_changed_at": "2026-12-06 18:47 UTC",
+    "last_offer_title": "Kettle IV",
+    "last_changed_at": "2026-12-07 00:49 UTC",
     "history": [
+        {
+            "at": "2026-12-07 00:49 UTC",
+            "old": "Stencil Parts",
+            "new": "Kettle IV"
+        },
         {
             "at": "2026-12-06 18:47 UTC",
             "old": "ARC Alloy",
@@ -246,11 +251,6 @@
             "at": "2026-11-11 21:40 UTC",
             "old": "Showstopper",
             "new": "Deadline"
-        },
-        {
-            "at": "2026-11-11 06:54 UTC",
-            "old": "Herbal Bandage",
-            "new": "Showstopper"
         }
     ]
 }
