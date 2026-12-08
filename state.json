@@ -1,7 +1,12 @@
 {
-    "last_offer_title": "Fabric",
-    "last_changed_at": "2026-12-07 23:07 UTC",
+    "last_offer_title": "Pop Trigger",
+    "last_changed_at": "2026-12-08 08:23 UTC",
     "history": [
+        {
+            "at": "2026-12-08 08:23 UTC",
+            "old": "Fabric",
+            "new": "Pop Trigger"
+        },
         {
             "at": "2026-12-07 23:07 UTC",
             "old": "Tempest IV",
@@ -246,11 +251,6 @@
             "at": "2026-11-12 18:39 UTC",
             "old": "Bastion Cell",
             "new": "Motor"
-        },
-        {
-            "at": "2026-11-12 10:30 UTC",
-            "old": "Hand Drill",
-            "new": "Bastion Cell"
         }
     ]
 }
