@@ -1,7 +1,12 @@
 {
-    "last_offer_title": "Il Toro IV",
-    "last_changed_at": "2026-12-09 19:13 UTC",
+    "last_offer_title": "Wolfpack",
+    "last_changed_at": "2026-12-10 08:27 UTC",
     "history": [
+        {
+            "at": "2026-12-10 08:27 UTC",
+            "old": "Il Toro IV",
+            "new": "Wolfpack"
+        },
         {
             "at": "2026-12-09 19:13 UTC",
             "old": "Bobcat IV",
@@ -246,11 +251,6 @@
             "at": "2026-11-13 12:44 UTC",
             "old": "Laser Level",
             "new": "Trigger 'Nade"
-        },
-        {
-            "at": "2026-11-13 04:43 UTC",
-            "old": "Wolfpack",
-            "new": "Laser Level"
         }
     ]
 }
