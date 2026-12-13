@@ -1,7 +1,12 @@
 {
-    "last_offer_title": "Calculator",
-    "last_changed_at": "2026-12-11 17:25 UTC",
+    "last_offer_title": "Osprey IV",
+    "last_changed_at": "2026-12-13 00:46 UTC",
     "history": [
+        {
+            "at": "2026-12-13 00:46 UTC",
+            "old": "Calculator",
+            "new": "Osprey IV"
+        },
         {
             "at": "2026-12-11 17:25 UTC",
             "old": "ARC Alloy",
@@ -246,11 +251,6 @@
             "at": "2026-11-14 19:20 UTC",
             "old": "Torrente",
             "new": "Looting Mk. 3 (Survivor)"
-        },
-        {
-            "at": "2026-11-14 07:19 UTC",
-            "old": "Battery",
-            "new": "Torrente"
         }
     ]
 }
