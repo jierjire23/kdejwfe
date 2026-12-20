@@ -1,7 +1,12 @@
 {
-    "last_offer_title": "Il Toro IV",
-    "last_changed_at": "2026-12-19 23:39 UTC",
+    "last_offer_title": "Laser Level",
+    "last_changed_at": "2026-12-20 19:26 UTC",
     "history": [
+        {
+            "at": "2026-12-20 19:26 UTC",
+            "old": "Il Toro IV",
+            "new": "Laser Level"
+        },
         {
             "at": "2026-12-19 23:39 UTC",
             "old": "Deadline",
@@ -246,11 +251,6 @@
             "at": "2026-11-20 05:02 UTC",
             "old": "Showstopper",
             "new": "Burletta"
-        },
-        {
-            "at": "2026-11-19 23:44 UTC",
-            "old": "Canister",
-            "new": "Showstopper"
         }
     ]
 }
