@@ -1,7 +1,12 @@
 {
-    "last_offer_title": "Laser Level",
-    "last_changed_at": "2026-12-20 19:26 UTC",
+    "last_offer_title": "Hand Drill",
+    "last_changed_at": "2026-12-21 18:03 UTC",
     "history": [
+        {
+            "at": "2026-12-21 18:03 UTC",
+            "old": "Laser Level",
+            "new": "Hand Drill"
+        },
         {
             "at": "2026-12-20 19:26 UTC",
             "old": "Il Toro IV",
@@ -246,11 +251,6 @@
             "at": "2026-11-20 21:53 UTC",
             "old": "Burletta",
             "new": "Vita Shot"
-        },
-        {
-            "at": "2026-11-20 05:02 UTC",
-            "old": "Showstopper",
-            "new": "Burletta"
         }
     ]
 }
