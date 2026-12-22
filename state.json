@@ -1,7 +1,12 @@
 {
-    "last_offer_title": "Hand Drill",
-    "last_changed_at": "2026-12-21 18:03 UTC",
+    "last_offer_title": "Snap Hook",
+    "last_changed_at": "2026-12-22 15:11 UTC",
     "history": [
+        {
+            "at": "2026-12-22 15:11 UTC",
+            "old": "Hand Drill",
+            "new": "Snap Hook"
+        },
         {
             "at": "2026-12-21 18:03 UTC",
             "old": "Laser Level",
@@ -246,11 +251,6 @@
             "at": "2026-11-21 10:34 UTC",
             "old": "Vita Shot",
             "new": "Epoxy Bucket"
-        },
-        {
-            "at": "2026-11-20 21:53 UTC",
-            "old": "Burletta",
-            "new": "Vita Shot"
         }
     ]
 }
