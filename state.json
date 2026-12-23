@@ -1,7 +1,12 @@
 {
-    "last_offer_title": "Metal Parts",
-    "last_changed_at": "2026-12-23 06:50 UTC",
+    "last_offer_title": "Duct Tape",
+    "last_changed_at": "2026-12-23 20:20 UTC",
     "history": [
+        {
+            "at": "2026-12-23 20:20 UTC",
+            "old": "Metal Parts",
+            "new": "Duct Tape"
+        },
         {
             "at": "2026-12-23 06:50 UTC",
             "old": "Snap Hook",
@@ -246,11 +251,6 @@
             "at": "2026-11-22 18:10 UTC",
             "old": "Calculator",
             "new": "Burletta"
-        },
-        {
-            "at": "2026-11-22 02:45 UTC",
-            "old": "Epoxy Bucket",
-            "new": "Calculator"
         }
     ]
 }
