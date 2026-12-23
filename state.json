@@ -1,7 +1,12 @@
 {
-    "last_offer_title": "Snap Hook",
-    "last_changed_at": "2026-12-22 15:11 UTC",
+    "last_offer_title": "Metal Parts",
+    "last_changed_at": "2026-12-23 06:50 UTC",
     "history": [
+        {
+            "at": "2026-12-23 06:50 UTC",
+            "old": "Snap Hook",
+            "new": "Metal Parts"
+        },
         {
             "at": "2026-12-22 15:11 UTC",
             "old": "Hand Drill",
@@ -246,11 +251,6 @@
             "at": "2026-11-22 02:45 UTC",
             "old": "Epoxy Bucket",
             "new": "Calculator"
-        },
-        {
-            "at": "2026-11-21 10:34 UTC",
-            "old": "Vita Shot",
-            "new": "Epoxy Bucket"
         }
     ]
 }
