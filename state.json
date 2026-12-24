@@ -1,7 +1,12 @@
 {
-    "last_offer_title": "Duct Tape",
-    "last_changed_at": "2026-12-23 20:20 UTC",
+    "last_offer_title": "Lure Grenade",
+    "last_changed_at": "2026-12-24 14:34 UTC",
     "history": [
+        {
+            "at": "2026-12-24 14:34 UTC",
+            "old": "Duct Tape",
+            "new": "Lure Grenade"
+        },
         {
             "at": "2026-12-23 20:20 UTC",
             "old": "Metal Parts",
@@ -246,11 +251,6 @@
             "at": "2026-11-23 15:37 UTC",
             "old": "Burletta",
             "new": "Bobcat"
-        },
-        {
-            "at": "2026-11-22 18:10 UTC",
-            "old": "Calculator",
-            "new": "Burletta"
         }
     ]
 }
