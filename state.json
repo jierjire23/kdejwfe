@@ -1,7 +1,12 @@
 {
-    "last_offer_title": "Deadline",
-    "last_changed_at": "2026-12-24 20:24 UTC",
+    "last_offer_title": "Metal Parts",
+    "last_changed_at": "2026-12-25 06:45 UTC",
     "history": [
+        {
+            "at": "2026-12-25 06:45 UTC",
+            "old": "Deadline",
+            "new": "Metal Parts"
+        },
         {
             "at": "2026-12-24 20:24 UTC",
             "old": "Lure Grenade",
@@ -246,11 +251,6 @@
             "at": "2026-11-24 13:08 UTC",
             "old": "Anvil",
             "new": "Snap Hook"
-        },
-        {
-            "at": "2026-11-24 02:42 UTC",
-            "old": "Bobcat",
-            "new": "Anvil"
         }
     ]
 }
