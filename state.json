@@ -1,7 +1,12 @@
 {
-    "last_offer_title": "Processor",
-    "last_changed_at": "2026-12-27 18:39 UTC",
+    "last_offer_title": "Laser Level",
+    "last_changed_at": "2026-12-28 10:40 UTC",
     "history": [
+        {
+            "at": "2026-12-28 10:40 UTC",
+            "old": "Processor",
+            "new": "Laser Level"
+        },
         {
             "at": "2026-12-27 18:39 UTC",
             "old": "Bantam IV",
@@ -246,11 +251,6 @@
             "at": "2026-11-26 09:03 UTC",
             "old": "Rascal Blueprint",
             "new": "Sensors"
-        },
-        {
-            "at": "2026-11-26 00:47 UTC",
-            "old": "Radial Press",
-            "new": "Rascal Blueprint"
         }
     ]
 }
