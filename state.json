@@ -1,7 +1,12 @@
 {
-    "last_offer_title": "Vulcano IV",
-    "last_changed_at": "2026-12-30 15:52 UTC",
+    "last_offer_title": "Outpost 1-4",
+    "last_changed_at": "2026-12-31 09:40 UTC",
     "history": [
+        {
+            "at": "2026-12-31 09:40 UTC",
+            "old": "Vulcano IV",
+            "new": "Outpost 1-4"
+        },
         {
             "at": "2026-12-30 15:52 UTC",
             "old": "Power Rod",
@@ -246,11 +251,6 @@
             "at": "2026-11-28 11:12 UTC",
             "old": "Canto Blueprint",
             "new": "Vulcano IV"
-        },
-        {
-            "at": "2026-11-28 02:51 UTC",
-            "old": "Hullcracker IV",
-            "new": "Canto Blueprint"
         }
     ]
 }
